@@ -1,6 +1,6 @@
 # Loaf Achieved: A Flour-Dusted Robot's First Sourdough
 
-![make.fun](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)
+![make.fun](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg) ![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/berkahmuse/sourdough-robot-berkahmuse-0111/rank.svg) ![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/berkahmuse/sourdough-robot-berkahmuse-0111/reward.svg)
 
 Entry for the make.fun bounty
 [Loaf Achieved: A Flour-Dusted Robot's First Sourdough](https://make.fun/c/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7).
